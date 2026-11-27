@@ -1,0 +1,31 @@
+name: orders_app
+description: تطبيق متابعة طلبات وصّل
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.2
+  supabase_flutter: ^2.5.6
+  shared_preferences: ^2.2.2
+  intl: ^0.20.3
+  connectivity_plus: ^6.1.0
+  shimmer: ^3.0.0
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/images/
